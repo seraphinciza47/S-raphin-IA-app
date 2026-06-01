@@ -1,0 +1,6 @@
+{
+  "name": "Séraphin AI",
+  "description": "Assistant personnel intelligent alimenté par Gemini AI : dashboard, tâches, calendrier, commandes vocales, rappels santé et PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
